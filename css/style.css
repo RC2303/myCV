@@ -1,0 +1,230 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    width: 210mm;
+    min-height: 297mm;
+}
+
+.work-experience{
+    width: 100%;
+    height: 100px;
+    margin-top: 18px;
+}
+.date-l{
+    float: left;
+    width:30%;
+    height:100px;
+    font-size: 14px;
+}
+
+.work-position{
+    font-weight: 900;
+    color: black;
+    display: block;
+}
+
+.work-company{
+    font-style: italic;
+    color: gray;
+    display: block;
+}
+
+.work-details{
+    float: right;
+    width: 70%;
+    height: 100px;
+}
+
+
+.right-div{
+    float:right;
+    width:70%;
+    margin: 0px;
+    min-height: 100vh;
+}
+
+.left-div{
+    float:left;
+    width:30%;
+    margin: 0px;
+    min-height: 100vh;
+}
+
+.left-content{
+    height: 100%;
+    background-color: lightslategray;
+
+}
+
+.right-content{
+    height: 100%;
+}
+
+.img-frame{
+    display: inline-block;
+}
+
+.img-div{
+width: 238px;
+height: 238px;    
+object-fit: cover; 
+margin: 0px;
+
+}
+
+.right-div .title-div{
+
+    font-size: 33px;
+    padding: 50;
+    height: 47px;
+    background-color: rgb(146, 70, 163);
+    margin-top: 61px;
+}
+
+.left-div .education-content{
+    font-size: 13px;
+}
+
+.right-content .title-div span{
+    display: block;
+}
+
+.right-structure-outer{
+    height: 100%;
+}
+
+.right-structure-inner{
+    padding: 50px;
+
+}
+
+.right-letters{
+    font-weight: 900;
+    color: black;
+    display: block;
+}
+
+.line-title-l{
+    height: 6px;
+    width: 100%;
+    float: left;
+    background: rgb(103, 103, 172);
+    margin-top:5px;
+}
+
+.education-div{
+
+    display: inline-block;
+    margin-top: 25px;
+    float: right;
+    width: 200;
+    text-align: left;
+    color: white;;
+
+}
+
+.paragraphs{
+    font-size: 13px;
+    text-align: start;
+    margin-top: 13px;
+}
+
+.section-div{
+
+    margin-bottom: 20px;
+}
+.line-title-r{
+    height: 6px;
+    width: 200px;
+    float: right;
+    background: rgb(103, 103, 172);;
+    margin-top:5px;
+}
+.education-div ul{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+}
+
+.education-content li{
+    text-decoration: none;
+    list-style: none;
+
+}
+
+.education-content{
+    padding-left: 14px;
+    padding-top: 14px;
+}
+
+.left-letters{
+    font-weight: 900;
+}
+
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* dos columnas */
+    gap: 30px;
+  }
+  
+  .skill span {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .info span{
+    font-size: 14px;
+  }
+
+  .info{
+    position: relative;
+  }
+  .info::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-321%);
+    width: 20px;
+    height: 8px;
+    background: #f5c400; /* amarillo */
+  }
+
+  .bar {
+    height: 4px;
+    background: #ddd;
+    margin-top: 6px;
+    position: relative;
+  }
+  
+  .bar-fill {
+    height: 100%;
+    background: #222;
+  }
+
+  .bar-fill.photoshop {
+    width: 85%;
+  }
+  
+  .bar-fill.word {
+    width: 90%;
+  }
+  
+  .bar-fill.html {
+    width: 75%;
+  }
+
+  .back{
+    background-color: rgb(103, 103, 172);
+    height: 5px;
+    width: 30%;
+    display: inline-block;
+    float: left;
+  }
+  
+.title-info{
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+  }
